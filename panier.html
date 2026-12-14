@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon panier — Hydra</title>
+  <meta name="claude:search" content="Panier d'achat de la boutique de gourdes Hydra. On voit les gourdes ajoutées, on change les quantités ou on retire un article, et le total se calcule avec la livraison offerte dès 40 euros. Liste d'articles à gauche, récapitulatif de commande à droite.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="nav conteneur">
+      <a href="index.html" class="logo">Hydra<span>.</span></a>
+      <ul>
+        <li class="masquer-mobile"><a href="index.html#produits">Boutique</a></li>
+        <li class="masquer-mobile"><a href="index.html#avantages">Pourquoi nous</a></li>
+        <li><a href="panier.html" class="panier-lien">Panier <span class="panier-compteur" hidden>0</span></a></li>
+        <li><a href="connexion.html" class="btn">Se connecter</a></li>
+        <li><a href="inscription.html" class="btn">S'inscrire</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="conteneur page-panier">
+    <p class="fil-ariane"><a href="index.html">Accueil</a> › Mon panier</p>
+    <h1>Mon panier</h1>
+
+    <!-- Panier vide -->
+    <div id="panier-vide" class="panier-vide" hidden>
+      <div class="gourde" style="--couleur:#d4dee2">
+        <div class="bouchon"></div><div class="col"></div><div class="corps"></div>
+      </div>
+      <h2>Votre panier est vide</h2>
+      <p>Découvrez nos gourdes et trouvez celle qui vous accompagnera partout.</p>
+      <a href="index.html#produits" class="btn">Voir la boutique</a>
+    </div>
+
+    <!-- Panier avec articles -->
+    <div id="panier-contenu" class="panier-grille" hidden>
+      <div>
+        <div id="panier-lignes"></div>
+        <div class="panier-actions">
+          <a href="index.html#produits" class="lien">← Continuer mes achats</a>
+          <button id="vider" class="lien-suppr">Vider le panier</button>
+        </div>
+      </div>
+
+      <aside class="recap">
+        <h2>Récapitulatif</h2>
+        <div class="seuil">
+          <p id="seuil"></p>
+          <div class="seuil-piste"><div id="seuil-barre"></div></div>
+        </div>
+        <dl>
+          <div><dt>Sous-total</dt><dd id="sous-total">0,00 €</dd></div>
+          <div><dt>Livraison</dt><dd id="livraison">–</dd></div>
+          <div class="recap-total"><dt>Total TTC</dt><dd id="total">0,00 €</dd></div>
+        </dl>
+        <a href="connexion.html" class="btn btn-large">Passer la commande</a>
+        <p class="recap-note">Paiement sécurisé · Retours sous 30 jours</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="contact">
+    <div class="conteneur">
+      <div class="footer-grille">
+        <div>
+          <a href="index.html" class="logo">Hydra<span>.</span></a>
+          <p>Des gourdes durables pour une hydratation responsable.</p>
+        </div>
+        <div>
+          <h4>Boutique</h4>
+          <ul>
+            <li><a href="index.html#produits">Toutes les gourdes</a></li>
+            <li><a href="index.html#produits">Promotions</a></li>
+            <li><a href="connexion.html">Mon compte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>contact@hydra.fr</li>
+            <li>01 23 45 67 89</li>
+            <li>Lun – Ven, 9 h – 18 h</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Hydra. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="panier.js"></script>
+</body>
+</html>
