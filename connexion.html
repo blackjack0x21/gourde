@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion — Hydra</title>
+  <meta name="claude:search" content="Page de connexion et d'inscription d'une boutique de gourdes. On saisit son e-mail et son mot de passe pour accéder à son compte, ou on crée un compte. Formulaire login en carte blanche à côté d'un panneau bleu illustré.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="nav conteneur">
+      <a href="index.html" class="logo">Hydra<span>.</span></a>
+      <ul>
+        <li><a href="index.html">← Retour à la boutique</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-connexion">
+
+    <!-- Colonne visuelle -->
+    <div class="connexion-visuel">
+      <div class="hero-visuel">
+        <div class="gourde petite" style="--couleur:#f28f3b">
+          <div class="bouchon"></div><div class="col"></div><div class="corps"></div>
+        </div>
+        <div class="gourde grande" style="--couleur:#e9f5f7">
+          <div class="bouchon"></div><div class="col"></div><div class="corps"></div>
+        </div>
+        <div class="gourde" style="--couleur:#2a9d8f">
+          <div class="bouchon"></div><div class="col"></div><div class="corps"></div>
+        </div>
+      </div>
+      <h2>Bon retour parmi nous !</h2>
+      <p>Connectez-vous pour suivre vos commandes, gérer vos adresses et profiter de vos avantages fidélité.</p>
+    </div>
+
+    <!-- Colonne formulaire -->
+    <div class="connexion-formulaire">
+      <div class="carte">
+
+        <div class="onglets">
+          <a href="#connexion">Connexion</a>
+          <a href="#inscription">Inscription</a>
+        </div>
+
+        <!-- Formulaire de connexion -->
+        <div class="panneau" id="connexion">
+          <h1>Se connecter</h1>
+          <p class="sous-titre">Accédez à votre compte utilisateur.</p>
+
+          <form action="#" method="post">
+            <div class="champ">
+              <label for="email">Adresse e-mail</label>
+              <input type="email" id="email" name="email" placeholder="vous@exemple.fr" autocomplete="email" required>
+            </div>
+
+            <div class="champ">
+              <label for="mdp">Mot de passe</label>
+              <input type="password" id="mdp" name="mdp" placeholder="••••••••" autocomplete="current-password" minlength="8" required>
+            </div>
+
+            <div class="options">
+              <label><input type="checkbox" name="souvenir"> Se souvenir de moi</label>
+              <a href="#" class="lien">Mot de passe oublié ?</a>
+            </div>
+
+            <button type="submit" class="btn btn-large">Se connecter</button>
+          </form>
+
+          <p class="bas-carte">Pas encore de compte ? <a href="#inscription" class="lien">Créer un compte</a></p>
+        </div>
+
+        <!-- Formulaire d'inscription -->
+        <div class="panneau" id="inscription">
+          <h1>Créer un compte</h1>
+          <p class="sous-titre">Rejoignez Hydra et profitez de -10 % sur votre 1ʳᵉ commande.</p>
+
+          <form action="#" method="post">
+            <div class="champ">
+              <label for="nom">Nom complet</label>
+              <input type="text" id="nom" name="nom" placeholder="Jean Dupont" autocomplete="name" required>
+            </div>
+
+            <div class="champ">
+              <label for="email-inscription">Adresse e-mail</label>
+              <input type="email" id="email-inscription" name="email" placeholder="vous@exemple.fr" autocomplete="email" required>
+            </div>
+
+            <div class="champ">
+              <label for="mdp-inscription">Mot de passe</label>
+              <input type="password" id="mdp-inscription" name="mdp" placeholder="8 caractères minimum" autocomplete="new-password" minlength="8" required>
+            </div>
+
+            <div class="options">
+              <label><input type="checkbox" name="cgu" required> J'accepte les conditions générales</label>
+            </div>
+
+            <button type="submit" class="btn btn-large">Créer mon compte</button>
+          </form>
+
+          <p class="bas-carte">Déjà inscrit ? <a href="#connexion" class="lien">Se connecter</a></p>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+</body>
+</html>
